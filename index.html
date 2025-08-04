@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Day Finder</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h2>Find the Day by Number</h2>
+      <p>Enter a number (1–7):</p>
+      <input type="text" id="inputNumber" onkeyup="inputNumberOnKeyUp()" />
+      <p id="inputNumberError"></p>
+      <input type="submit" id="enterBtn" value="Enter" />
+
+      <table>
+        <tr>
+          <th>Number</th>
+          <th>Day</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td id="numberOne" style="display: none">Monday</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td id="numberTwo" style="display: none">Tuesday</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td id="numberThree" style="display: none">Wednesday</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td id="numberFour" style="display: none">Thursday</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td id="numberFive" style="display: none">Friday</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td id="numberSix" style="display: none">Saturday</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td id="numberSeven" style="display: none">Sunday</td>
+        </tr>
+      </table>
+    </div>
+
+
+    <script src="script.js"></script>
+  </body>
+</html>
